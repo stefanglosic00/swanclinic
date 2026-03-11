@@ -1,0 +1,980 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Swan Clinic – Frumusețe & Eleganță</title>
+<meta name="description" content="Swan Clinic clinică premium de dermatologie, dermato-estetică și chirurgie plastică în București, Sector 1. Botox, acid hialuronic, PRP, blefaroplastie și terapii regenerative. Programări: 0774 495 232.">
+<meta name="robots" content="index, follow">
+<meta property="og:title" content="Swan Clinic Frumusețe Fără Compromis">
+<meta property="og:description" content="Clinică premium de estetică și dermatologie în București, Sector 1. Oferte exclusive pentru luna femeii.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.png" type="image/png">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Didact+Gothic&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --g:#b8963e; --g2:#d4af6a; --g3:#ede0c4;
+  --ink:#111008; --paper:#f9f5ee; --paper2:#f2ece0;
+  --mid:#7a6e5f; --rule:rgba(184,150,62,.3);
+}
+html{scroll-behavior:smooth;}
+body{background:var(--paper);color:var(--ink);font-family:'Didact Gothic',sans-serif;overflow-x:hidden;}
+
+/* NAV */
+nav{position:fixed;top:var(--promo-total);left:0;right:0;z-index:200;padding:28px 64px;display:flex;align-items:center;justify-content:space-between;transition:all .5s;}
+nav.s{background:rgba(249,245,238,.96);backdrop-filter:blur(16px);padding:16px 64px;border-bottom:1px solid var(--rule);}
+.logo{font-family:'Playfair Display',serif;font-size:1.1rem;letter-spacing:.26em;color:#fff;text-decoration:none;transition:color .4s;}
+nav.s .logo{color:var(--ink);}
+.logo b{color:var(--g2);font-weight:400;}
+nav.s .logo b{color:var(--g);}
+.nav-r{display:flex;align-items:center;gap:44px;}
+.nav-r a{font-size:.75rem;letter-spacing:.18em;text-transform:uppercase;color:rgba(255,255,255,.65);text-decoration:none;transition:color .3s;}
+nav.s .nav-r a{color:var(--mid);}
+.nav-r a:hover{color:var(--g2);}
+nav.s .nav-r a:hover{color:var(--g);}
+.nav-cta{font-family:'Playfair Display',serif;font-size:.9rem;color:var(--g2)!important;letter-spacing:.06em!important;text-transform:none!important;}
+nav.s .nav-cta{color:var(--g)!important;}
+
+/* HAMBURGER */
+.hamburger{display:none;flex-direction:column;justify-content:center;gap:5px;width:36px;height:36px;background:none;border:none;cursor:pointer;padding:4px;z-index:201;}
+.hamburger span{display:block;width:22px;height:1.5px;background:#fff;transition:all .35s ease;transform-origin:center;}
+nav.s .hamburger span{background:var(--ink);}
+.hamburger.open span:nth-child(1){transform:translateY(6.5px) rotate(45deg);}
+.hamburger.open span:nth-child(2){opacity:0;transform:scaleX(0);}
+.hamburger.open span:nth-child(3){transform:translateY(-6.5px) rotate(-45deg);}
+
+/* MOBILE MENU OVERLAY */
+.mob-menu{position:fixed;inset:0;z-index:199;background:var(--ink);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:40px;opacity:0;pointer-events:none;transition:opacity .4s ease;}
+.mob-menu.open{opacity:1;pointer-events:all;}
+.mob-menu a{font-family:'Playfair Display',serif;font-size:clamp(2rem,8vw,3.5rem);font-weight:400;color:rgba(249,245,238,.5);text-decoration:none;letter-spacing:.06em;transition:color .3s;}
+.mob-menu a:hover,.mob-menu a:focus{color:var(--g2);}
+.mob-menu .mob-divider{width:48px;height:1px;background:rgba(184,150,62,.25);}
+.mob-menu .mob-phone{font-family:'Playfair Display',serif;font-size:1.4rem;font-style:italic;color:var(--g2);text-decoration:none;margin-top:8px;}
+
+/* HERO */
+#hero{min-height:100vh;display:flex;flex-direction:column;justify-content:flex-end;padding:0 64px 88px;position:relative;overflow:hidden;}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 25%;z-index:0;}
+.hero-ov1{position:absolute;inset:0;z-index:1;background:linear-gradient(to top,rgba(8,6,2,.92) 0%,rgba(8,6,2,.4) 50%,rgba(8,6,2,.18) 100%);}
+.hero-ov2{position:absolute;inset:0;z-index:1;background:linear-gradient(to right,rgba(8,6,2,.5) 0%,transparent 65%);}
+.hero-rule{position:absolute;top:0;left:64px;right:64px;height:1px;background:linear-gradient(to right,transparent,rgba(184,150,62,.35),transparent);z-index:2;}
+.htag{position:relative;z-index:2;font-size:.58rem;letter-spacing:.42em;text-transform:uppercase;color:var(--g2);margin-bottom:36px;display:flex;align-items:center;gap:16px;animation:fadeUp .8s ease .4s both;}
+.htag::before{content:'';width:36px;height:1px;background:var(--g);}
+.hh{position:relative;z-index:2;font-family:'Playfair Display',serif;font-size:clamp(3.8rem,8.5vw,8.5rem);font-weight:400;line-height:.9;letter-spacing:-.015em;color:#fff;max-width:820px;animation:fadeUp .9s ease .55s both;}
+.hh em{font-style:italic;color:var(--g2);display:block;}
+.hbottom{position:relative;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;margin-top:52px;animation:fadeUp .9s ease .7s both;}
+.hdesc{max-width:340px;font-size:.78rem;line-height:2.1;color:rgba(255,255,255,.5);letter-spacing:.04em;}
+.hacts{display:flex;flex-direction:column;align-items:flex-end;gap:12px;}
+.btn-g{background:var(--g);color:var(--paper);padding:15px 46px;text-decoration:none;font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;transition:background .3s,transform .2s;display:inline-block;}
+.btn-g:hover{background:#fff;color:var(--ink);transform:translateY(-2px);}
+.btn-o{border:1px solid rgba(255,255,255,.28);color:rgba(255,255,255,.7);padding:13px 46px;text-decoration:none;font-size:.63rem;letter-spacing:.22em;text-transform:uppercase;transition:all .3s;display:inline-block;}
+.btn-o:hover{border-color:var(--g2);color:var(--g2);transform:translateY(-2px);}
+.scrollhint{position:absolute;bottom:72px;left:50%;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:10px;z-index:2;animation:fadeIn 1s ease 1.2s both;}
+.scrollhint span{font-size:.5rem;letter-spacing:.35em;text-transform:uppercase;color:rgba(255,255,255,.28);writing-mode:vertical-lr;}
+.sbar{width:1px;height:44px;background:linear-gradient(var(--g),transparent);animation:scrollP 2s ease infinite;}
+
+/* TICKER */
+.ticker-wrap{background:var(--ink);overflow:hidden;padding:12px 0;}
+.ticker-t{display:flex;white-space:nowrap;animation:ticker 30s linear infinite;}
+.ti{font-size:.57rem;letter-spacing:.35em;text-transform:uppercase;color:var(--g2);padding:0 40px;}
+.ts{color:rgba(184,150,62,.28);}
+
+/* ABOUT — image left, text right */
+#about{background:var(--paper);}
+.about-wrap{display:grid;grid-template-columns:1fr 1fr;}
+.about-img-col{position:relative;min-height:700px;overflow:hidden;}
+.about-img-col img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;}
+.about-img-overlay{position:absolute;inset:0;background:linear-gradient(to right,transparent 60%,var(--paper) 100%);}
+.about-txt-col{padding:120px 80px 120px 60px;display:flex;flex-direction:column;justify-content:center;gap:32px;}
+.sec-label{font-size:.55rem;letter-spacing:.45em;text-transform:uppercase;color:var(--g);display:flex;align-items:center;gap:12px;}
+.sec-label::before{content:'';width:28px;height:1px;background:var(--g);}
+.sec-h{font-family:'Playfair Display',serif;font-size:clamp(2rem,3.5vw,3.2rem);font-weight:400;line-height:1.08;letter-spacing:-.01em;}
+.sec-h em{font-style:italic;color:var(--g);}
+.sec-p{font-size:.8rem;line-height:2.1;color:var(--mid);letter-spacing:.04em;}
+.about-quote-block{border-left:2px solid var(--g);padding-left:24px;}
+.about-quote-block p{font-family:'Playfair Display',serif;font-size:1.1rem;font-style:italic;line-height:1.65;color:var(--ink);}
+.about-quote-block p mark{background:none;color:var(--g);}
+.about-stats{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-top:16px;border-top:1px solid var(--rule);}
+.astat .asn{font-family:'Playfair Display',serif;font-size:2rem;color:var(--g);display:block;line-height:1;}
+.astat .asl{font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;color:var(--mid);margin-top:4px;display:block;}
+
+/* SERVICES — image cards */
+#services{background:var(--ink);padding:120px 64px;color:var(--paper);}
+.srv-hdr{display:flex;justify-content:space-between;align-items:flex-end;margin-bottom:64px;}
+.srv-hdr-h{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.8rem);font-weight:400;line-height:1.05;}
+.srv-hdr-h em{font-style:italic;color:var(--g2);}
+.srv-hdr-p{max-width:280px;font-size:.75rem;line-height:1.9;color:rgba(249,245,238,.38);letter-spacing:.04em;}
+.srv-cards{display:flex;height:550px;gap:2px;}
+.sc{position:relative;overflow:hidden;width:25%;transition:width 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94);}
+.srv-cards:hover .sc{width:20%;}
+.srv-cards .sc:hover{width:40%;}
+.sc img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.16,1,.3,1);}
+.sc:hover img{transform:scale(1.08);}
+.sc-ov{position:absolute;inset:0;background:linear-gradient(to top,rgba(8,6,2,.88) 0%,rgba(8,6,2,.2) 60%,transparent 100%);transition:opacity .4s;}
+.sc-top{position:absolute;top:20px;left:20px;z-index:2;}
+.sc-num{font-family:'Playfair Display',serif;font-size:2.2rem;font-weight:400;color:rgba(212,175,106,.25);line-height:1;transition:color .4s;}
+.sc:hover .sc-num{color:var(--g2);}
+.sc-body{position:absolute;bottom:0;left:0;right:0;padding:28px 24px;z-index:2;}
+.sc-name{font-family:'Playfair Display',serif;font-size:1.2rem;font-weight:400;margin-bottom:6px;color:#fff;}
+.sc-sub{font-size:.62rem;letter-spacing:.16em;text-transform:uppercase;color:rgba(212,175,106,.6);}
+.sc-tag{display:inline-block;margin-top:12px;font-size:.54rem;letter-spacing:.25em;text-transform:uppercase;color:var(--g2);border:1px solid rgba(212,175,106,.25);padding:5px 12px;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .35s;}
+.sc:hover .sc-tag{opacity:1;transform:none;}
+
+/* OFFERS */
+#oferte{padding:120px 64px;background:var(--paper2);}
+.oferte-top{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end;margin-bottom:80px;}
+.oferte-h{font-family:'Playfair Display',serif;font-size:clamp(2.6rem,5vw,5rem);font-weight:400;line-height:1;}
+.oferte-h em{font-style:italic;color:var(--g);display:block;}
+.olabel{font-size:.56rem;letter-spacing:.45em;text-transform:uppercase;color:var(--g);display:block;margin-bottom:16px;}
+.oferte-side{font-size:.78rem;line-height:2.05;color:var(--mid);letter-spacing:.04em;border-left:2px solid var(--g);padding-left:24px;}
+
+/* Offers with side image */
+.offers-layout{display:grid;grid-template-columns:1fr 420px;gap:4px;}
+.prices-col{}
+.prices{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:var(--rule);}
+.pb{background:var(--paper2);padding:44px 40px;}
+.pb-label{font-size:.54rem;letter-spacing:.45em;text-transform:uppercase;color:var(--g);margin-bottom:24px;display:flex;align-items:center;gap:10px;}
+.pb-label::after{content:'';flex:1;height:1px;background:var(--rule);}
+.pr{display:flex;align-items:baseline;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(184,150,62,.1);}
+.pr:last-child{border-bottom:none;}
+.pr-name{font-family:'Playfair Display',serif;font-size:1.05rem;font-weight:400;}
+.pr-name small{display:block;font-family:'Didact Gothic',sans-serif;font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mid);margin-top:2px;}
+.pr-val{font-family:'Playfair Display',serif;font-size:1.8rem;font-weight:400;color:var(--g);line-height:1;}
+.pr-val sup{font-size:.55em;color:var(--mid);}
+.pr-from{font-size:.52rem;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);display:block;margin-bottom:1px;text-align:right;}
+.offers-img-col{position:relative;overflow:hidden;}
+.offers-img-col img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
+.offers-img-col-ov{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 50%,rgba(8,6,2,.75) 100%);}
+.offers-img-label{position:absolute;bottom:32px;left:32px;right:32px;z-index:2;}
+.offers-img-label p{font-family:'Playfair Display',serif;font-size:1.5rem;font-style:italic;color:#fff;line-height:1.4;}
+.offers-img-label span{font-size:.58rem;letter-spacing:.3em;text-transform:uppercase;color:var(--g2);display:block;margin-bottom:8px;}
+
+/* CTA banner */
+.cta-strip{background:var(--ink);padding:72px 64px;display:flex;align-items:center;justify-content:space-between;margin-top:4px;}
+.cta-l{}
+.cta-tag{font-size:.54rem;letter-spacing:.42em;text-transform:uppercase;color:var(--g);display:block;margin-bottom:12px;}
+.cta-h{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.2vw,3rem);font-weight:400;line-height:1.1;color:var(--paper);}
+.cta-h em{font-style:italic;color:var(--g2);}
+.cta-phone{font-family:'Playfair Display',serif;font-size:clamp(1.8rem,3.2vw,3rem);font-style:italic;color:var(--g2);text-decoration:none;transition:color .3s;}
+.cta-phone:hover{color:#fff;}
+
+/* GALLERY GRID — full bleed */
+#gallery{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:280px 280px;gap:3px;}
+.gi{overflow:hidden;position:relative;}
+.gi img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.16,1,.3,1);}
+.gi:hover img{transform:scale(1.07);}
+.gi.w2{grid-column:span 2;}
+.gi.w3{grid-column:span 3;}
+.gi.h2{grid-row:span 2;}
+.gi-label{position:absolute;inset:0;background:rgba(8,6,2,0);display:flex;align-items:flex-end;padding:20px;transition:background .4s;}
+.gi:hover .gi-label{background:rgba(8,6,2,.35);}
+.gi-label span{font-size:.55rem;letter-spacing:.28em;text-transform:uppercase;color:rgba(255,255,255,0);transition:color .4s;}
+.gi:hover .gi-label span{color:var(--g2);}
+
+/* CONTACT */
+#contact{padding:120px 64px 0;background:var(--paper);}
+.contact-g{display:grid;grid-template-columns:1fr 1.1fr;gap:100px;align-items:start;padding-bottom:100px;}
+.ch{font-family:'Playfair Display',serif;font-size:clamp(2.2rem,4vw,3.6rem);font-weight:400;line-height:1.05;margin-bottom:52px;}
+.ch em{font-style:italic;color:var(--g);}
+.cinfo-list{}
+.ci{padding:20px 0;border-bottom:1px solid var(--rule);display:grid;grid-template-columns:100px 1fr;gap:12px;align-items:start;}
+.cik{font-size:.54rem;letter-spacing:.35em;text-transform:uppercase;color:var(--g);padding-top:3px;}
+.civ{font-family:'Playfair Display',serif;font-size:.95rem;line-height:1.7;}
+.civ a{color:inherit;text-decoration:none;}
+.civ a:hover{color:var(--g);}
+.ftitle{font-family:'Playfair Display',serif;font-size:1.45rem;font-style:italic;color:var(--mid);margin-bottom:40px;}
+.field{border-bottom:1px solid var(--rule);transition:border-color .3s;}
+.field:focus-within{border-color:var(--g);}
+.field input,.field textarea{width:100%;background:transparent;border:none;outline:none;padding:17px 0;color:var(--ink);font-family:'Didact Gothic',sans-serif;font-size:.76rem;letter-spacing:.08em;}
+.field input::placeholder,.field textarea::placeholder{color:rgba(122,110,95,.4);font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;}
+.field textarea{resize:none;height:90px;}
+.frow{display:grid;grid-template-columns:1fr 1fr;}
+.frow .field:first-child{border-right:1px solid var(--rule);padding-right:22px;}
+.frow .field:last-child{padding-left:22px;}
+.fsub-row{margin-top:26px;display:flex;align-items:center;justify-content:space-between;}
+.fnote{font-size:.58rem;letter-spacing:.1em;color:var(--mid);max-width:180px;line-height:1.8;}
+.btn-sub{background:var(--ink);color:var(--paper);border:none;padding:16px 50px;font-family:'Didact Gothic',sans-serif;font-size:.64rem;letter-spacing:.25em;text-transform:uppercase;transition:background .3s,transform .2s;}
+.btn-sub:hover{background:var(--g);transform:translateY(-2px);}
+
+/* MAP */
+.map-label{font-size:.54rem;letter-spacing:.42em;text-transform:uppercase;color:var(--g);display:flex;align-items:center;gap:12px;padding:18px 64px;background:var(--paper);border-top:1px solid var(--rule);}
+.map-label::after{content:'';flex:1;height:1px;background:var(--rule);}
+.map-frame{width:100%;height:480px;border:none;display:block;filter:grayscale(15%) contrast(1.05);}
+
+/* FOOTER */
+footer{background:var(--ink);}
+.footer-top{display:grid;grid-template-columns:1.7fr 1fr 1fr 1fr;gap:56px;padding:80px 64px 60px;border-bottom:1px solid rgba(184,150,62,.1);}
+.f-logo{font-family:'Playfair Display',serif;font-size:1.9rem;letter-spacing:.16em;color:var(--g2);display:block;line-height:1.1;margin-bottom:18px;}
+.f-logo em{font-style:italic;color:rgba(212,175,106,.5);}
+.f-brand-p{font-size:.73rem;line-height:1.95;color:rgba(249,245,238,.33);letter-spacing:.04em;margin-bottom:28px;max-width:260px;}
+.f-socials{display:flex;gap:12px;}
+.fsoc{width:36px;height:36px;border:1px solid rgba(184,150,62,.18);display:flex;align-items:center;justify-content:center;color:rgba(212,175,106,.5);text-decoration:none;transition:all .3s;}
+.fsoc:hover{border-color:var(--g);color:var(--g2);}
+.fcol-title{font-size:.54rem;letter-spacing:.45em;text-transform:uppercase;color:var(--g);display:block;margin-bottom:22px;padding-bottom:14px;border-bottom:1px solid rgba(184,150,62,.1);}
+.fcol-list{list-style:none;display:flex;flex-direction:column;gap:11px;}
+.fcol-list li{font-size:.73rem;letter-spacing:.05em;color:rgba(249,245,238,.32);line-height:1.5;}
+.fcol-list a{color:rgba(249,245,238,.42);text-decoration:none;transition:color .3s;}
+.fcol-list a:hover{color:var(--g2);}
+.schedule li{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(184,150,62,.06);}
+.schedule li:last-child{border-bottom:none;}
+.schedule li span:last-child{color:var(--g);font-family:'Playfair Display',serif;font-style:italic;font-size:.78rem;}
+.footer-mid{padding:28px 64px;display:flex;align-items:center;gap:28px;}
+.fml{flex:1;height:1px;background:rgba(184,150,62,.1);}
+.fmtag{display:flex;align-items:center;gap:14px;white-space:nowrap;}
+.fmtag-s{color:var(--g);font-size:.75rem;}
+.fmtag-t{font-size:.57rem;letter-spacing:.3em;text-transform:uppercase;color:rgba(249,245,238,.18);}
+.footer-bot{padding:20px 64px 40px;display:flex;align-items:center;justify-content:space-between;}
+.f-copy{font-size:.58rem;letter-spacing:.1em;color:rgba(249,245,238,.18);}
+.f-links{display:flex;align-items:center;gap:12px;}
+.f-links a{font-size:.58rem;letter-spacing:.1em;color:rgba(249,245,238,.26);text-decoration:none;transition:color .3s;}
+.f-links a:hover{color:var(--g2);}
+.f-links span{color:rgba(184,150,62,.18);font-size:.5rem;}
+
+/* REVEAL */
+.r{opacity:0;transform:translateY(28px);transition:opacity .9s cubic-bezier(.16,1,.3,1),transform .9s cubic-bezier(.16,1,.3,1);}
+.r.v{opacity:1;transform:none;}
+
+/* ===== PROMO BAR ===== */
+:root {
+  --promo-height: 40px;
+  --promo-safe-top: env(safe-area-inset-top, 0px);
+  --promo-total: calc(var(--promo-height) + var(--promo-safe-top));
+}
+body { 
+  padding-top: var(--promo-total); 
+}
+.promo-bar {
+  position: fixed; top: 0; left: 0; width: 100%; z-index: 9999;
+  background-color: #FDE047; color: #422006; height: var(--promo-height);
+  padding-top: var(--promo-safe-top); box-sizing: content-box; font-size: 13.5px; font-weight: 500;
+}
+.promo-container { height: 100%; max-width: 1240px; margin: 0 auto; padding: 0 16px; display: flex; align-items: center; }
+.promo-desktop { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 15px; }
+.promo-text { white-space: nowrap; }
+.promo-text a { color: #854d0e; font-weight: 600; transition: color 0.2s; text-decoration: none;}
+.promo-text a:hover { color: #a16207; }
+.promo-btn {
+  background-color: #ca8a04; color: white; padding: 5px 14px; text-decoration: none;
+  border-radius: 20px; font-size: 13px; font-weight: 600; transition: all 0.3s;
+}
+.promo-btn:hover { background-color: #a16207; transform: scale(1.05); }
+.promo-mobile { display: none; width: 100%; align-items: center; justify-content: space-between; gap: 10px; font-size: 12px; line-height: 1; }
+.promo-mobile .truncate { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.promo-mobile .no-wrap { white-space: nowrap; flex-shrink: 0; }
+.promo-mobile a { color: #854d0e; font-weight: 600; flex-shrink: 0; text-decoration: none; display: flex; align-items: center; }
+@media (max-width: 768px) {
+  .promo-desktop { display: none; }
+  .promo-mobile { display: flex; }
+}
+@media (max-width: 480px) {
+  .promo-mobile { font-size: 11px; gap: 6px; }
+  .promo-mobile .truncate { max-width: 90px; }
+}
+
+/* ===== WHATSAPP FLOATING BUTTON ===== */
+.whatsapp-float {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  background-color: #25D366;
+  color: white;
+  border-radius: 9999px;
+  box-shadow: 0 10px 25px rgba(37, 211, 102, 0.4);
+  transition: all 0.3s;
+  text-decoration: none;
+}
+.whatsapp-float:hover {
+  transform: scale(1.1);
+}
+.whatsapp-float svg {
+  width: 32px;
+  height: 32px;
+}
+
+/* ===== SKYRO CREDIT SECTION ===== */
+.skyro-credit {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 16px 64px;
+  background: var(--ink);
+  border-top: 1px solid rgba(184,150,62,.08);
+}
+.skyro-credit a {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: rgba(249,245,238,.25);
+  font-size: .6rem;
+  letter-spacing: .08em;
+  transition: color .3s;
+}
+.skyro-credit a:hover {
+  color: var(--g2);
+}
+.skyro-credit img {
+  height: 16px;
+  width: auto;
+  opacity: .6;
+  transition: opacity .3s;
+}
+.skyro-credit a:hover img {
+  opacity: 1;
+}
+@media (max-width: 576px) {
+  .skyro-credit {
+    padding: 14px 16px;
+  }
+  .skyro-credit a {
+    font-size: .55rem;
+  }
+  .skyro-credit img {
+    height: 14px;
+  }
+}
+
+@keyframes fadeUp{from{opacity:0;transform:translateY(22px);}to{opacity:1;transform:none;}}
+@keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+@keyframes scrollP{0%,100%{opacity:.3;}50%{opacity:1;}}
+@keyframes ticker{from{transform:translateX(0);}to{transform:translateX(-50%);}}
+
+@media(max-width:1024px){
+  .srv-cards{display:grid;grid-template-columns:repeat(2,1fr);height:auto;}
+  .sc,.srv-cards:hover .sc,.srv-cards .sc:hover{width:100%;aspect-ratio:3/4;}
+  #gallery{grid-template-columns:repeat(3,1fr);grid-template-rows:220px 220px;}
+  .gi.w3{grid-column:span 3;} .gi.w2{grid-column:span 1;}
+  .offers-layout{grid-template-columns:1fr;}
+  .offers-img-col{min-height:300px;position:relative;}
+}
+@media(max-width:900px){
+  nav{padding:18px 24px;} nav.s{padding:14px 24px;}
+  .nav-r a:not(.nav-cta){display:none;}
+  .nav-cta{display:none;}
+  .hamburger{display:flex;}
+  #hero,#services,#oferte,#contact{padding-left:24px;padding-right:24px;}
+  .about-wrap,.contact-g,.oferte-top{grid-template-columns:1fr;}
+  .about-img-col{min-height:340px;}
+  .about-txt-col{padding:60px 24px;}
+  .srv-cards{display:grid;grid-template-columns:1fr 1fr;height:auto;}
+  .sc{aspect-ratio:3/4;}
+  .srv-hdr{flex-direction:column;gap:16px;align-items:flex-start;}
+  #gallery{grid-template-columns:repeat(2,1fr);grid-template-rows:repeat(4,180px);}
+  .gi.w3,.gi.w2,.gi.h2{grid-column:span 1;grid-row:span 1;}
+  .cta-strip{flex-direction:column;gap:20px;text-align:center;padding:48px 24px;}
+  .footer-top{grid-template-columns:1fr 1fr;gap:36px;padding:48px 24px;}
+  .footer-mid,.footer-bot,.map-label{padding-left:24px;padding-right:24px;}
+  .footer-bot{flex-direction:column;gap:10px;text-align:center;}
+  .frow{grid-template-columns:1fr;}
+  .frow .field:first-child{border-right:none;padding-right:0;}
+  .frow .field:last-child{padding-left:0;}
+  .hbottom{flex-direction:column;gap:32px;align-items:flex-start;}
+  .hacts{align-items:flex-start;}
+  .offers-layout{grid-template-columns:1fr;}
+  .offers-img-col{min-height:280px;position:relative;}
+}
+
+/* ===== OPTIMIZARE MOBIL - ecrane mici ===== */
+@media(max-width:576px){
+  :root{--g:#b8963e; --g2:#d4af6a; --g3:#ede0c4;}
+  
+  /* NAV */
+  nav{padding:14px 18px;}
+  nav.s{padding:10px 18px;}
+  .logo img{height:26px;}
+  
+  /* HERO */
+  #hero{padding:0 16px 60px;min-height:90vh;}
+  .htag{font-size:.45rem;letter-spacing:.32em;margin-bottom:24px;gap:12px;}
+  .htag::before{width:24px;}
+  .hh{font-size:clamp(2.4rem,12vw,3.8rem);}
+  .hdesc{font-size:.72rem;line-height:1.8;max-width:100%;}
+  .hbottom{margin-top:32px;gap:28px;}
+  .hacts{gap:10px;width:100%;}
+  .btn-g,.btn-o{padding:14px 28px;font-size:.62rem;width:100%;text-align:center;}
+  .scrollhint{display:none;}
+  .hero-rule{left:16px;right:16px;}
+  
+  /* TICKER */
+  .ticker-wrap{padding:10px 0;}
+  .ti{font-size:.5rem;letter-spacing:.25em;padding:0 24px;}
+  
+  /* ABOUT */
+  .about-img-col{min-height:260px;}
+  .about-txt-col{padding:40px 16px;gap:24px;}
+  .sec-label{font-size:.5rem;letter-spacing:.35em;}
+  .sec-h{font-size:clamp(1.6rem,6vw,2rem);}
+  .sec-p{font-size:.76rem;line-height:1.9;}
+  .about-stats{grid-template-columns:1fr 1fr;gap:16px;}
+  .astat .asn{font-size:1.6rem;}
+  .astat .asl{font-size:.52rem;letter-spacing:.12em;}
+  .about-quote-block p{font-size:.95rem;}
+  
+  /* SERVICES */
+  #services{padding:60px 16px;}
+  .srv-hdr{margin-bottom:32px;}
+  .srv-hdr-h{font-size:clamp(1.8rem,7vw,2.2rem);}
+  .srv-hdr-p{font-size:.72rem;line-height:1.7;max-width:100%;}
+  .srv-cards{display:flex;gap:12px;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:8px;}
+  .srv-cards::-webkit-scrollbar{display:none;}
+  .sc{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:1/1;}
+  .sc-num{font-size:1.8rem;}
+  .sc-name{font-size:1rem;}
+  .sc-sub{font-size:.56rem;letter-spacing:.12em;}
+  .sc-tag{opacity:1;transform:none;font-size:.5rem;padding:4px 10px;}
+  
+  /* SERVICII - Pagination Dots */
+  .srv-dots{display:none;justify-content:center;gap:8px;padding:20px 16px;}
+  
+  /* OFFERS */
+  #oferte{padding:60px 16px;}
+  .oferte-top{gap:24px;margin-bottom:40px;}
+  .oferte-h{font-size:clamp(2rem,8vw,2.6rem);}
+  .olabel{font-size:.5rem;letter-spacing:.35em;margin-bottom:12px;}
+  .oferte-side{font-size:.74rem;line-height:1.85;padding-left:16px;}
+  .prices{grid-template-columns:1fr;}
+  .pb{padding:28px 16px;}
+  .pb-label{font-size:.5rem;letter-spacing:.35em;margin-bottom:16px;}
+  .pr{padding:12px 0;}
+  .pr-name{font-size:.9rem;}
+  .pr-name small{font-size:.52rem;}
+  .pr-val{font-size:1.5rem;}
+  .offers-img-col{min-height:220px;}
+  .offers-img-label{bottom:20px;left:20px;right:20px;}
+  .offers-img-label p{font-size:1.2rem;}
+  .offers-img-label span{font-size:.52rem;}
+  
+  /* CTA STRIP */
+  .cta-strip{padding:36px 16px;margin-top:2px;}
+  .cta-tag{font-size:.48rem;letter-spacing:.32em;margin-bottom:8px;}
+  .cta-h{font-size:clamp(1.4rem,5vw,1.8rem);}
+  .cta-phone{font-size:clamp(1.4rem,5vw,1.8rem);}
+  
+  /* GALLERY */
+  #gallery{display:flex;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:3px;padding:3px;}
+  #gallery::-webkit-scrollbar{display:none;}
+  .gi{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:1/1;height:auto;}
+  .gi:nth-child(1){flex:0 0 100%;}
+  .gi.w2,.gi.w3,.gi.h2{flex:0 0 100%;}
+  .gi-label{padding:14px;}
+  .gi-label span{font-size:.48rem;letter-spacing:.2em;}
+  
+  /* CONTACT */
+  #contact{padding:60px 16px 0;}
+  .contact-g{gap:40px;padding-bottom:60px;}
+  .ch{font-size:clamp(1.8rem,6vw,2.2rem);margin-bottom:32px;}
+  .ci{grid-template-columns:80px 1fr;gap:8px;padding:14px 0;}
+  .cik{font-size:.48rem;letter-spacing:.28em;}
+  .civ{font-size:.88rem;}
+  .ftitle{font-size:1.2rem;margin-bottom:28px;}
+  .field input,.field textarea{padding:14px 0;font-size:.72rem;}
+  .field input::placeholder,.field textarea::placeholder{font-size:.6rem;letter-spacing:.14em;}
+  .field textarea{height:70px;}
+  .fsub-row{flex-direction:column;gap:16px;align-items:stretch;}
+  .fnote{max-width:100%;text-align:center;font-size:.54rem;}
+  .btn-sub{width:100%;padding:14px 30px;font-size:.6rem;}
+  
+  /* MAP */
+  .map-label{padding:14px 16px;font-size:.48rem;letter-spacing:.32em;}
+  .map-frame{height:320px;}
+  
+  /* FOOTER */
+  .footer-top{grid-template-columns:1fr;gap:28px;padding:36px 16px;}
+  .f-logo{font-size:1.6rem;}
+  .f-brand-p{font-size:.7rem;max-width:100%;}
+  .fcol-title{font-size:.5rem;letter-spacing:.35em;margin-bottom:16px;}
+  .fcol-list li{font-size:.7rem;}
+  .schedule li{font-size:.68rem;}
+  .schedule li span:last-child{font-size:.72rem;}
+  .footer-mid{padding:20px 16px;flex-direction:column;gap:14px;}
+  .fmtag{flex-direction:column;gap:6px;}
+  .fmtag-s{font-size:.7rem;}
+  .fmtag-t{font-size:.5rem;letter-spacing:.24em;}
+  .footer-bot{padding:16px 16px 28px;}
+  .f-copy{font-size:.52rem;}
+  .f-links{font-size:.52rem;}
+  .f-links a{font-size:.52rem;}
+  
+  /* MOBILE MENU */
+  .mob-menu{gap:28px;}
+  .mob-menu a{font-size:clamp(1.6rem,7vw,2.4rem);}
+  .mob-phone{font-size:1.2rem;}
+  
+  /* SERVICII - Pagination Dots */
+  .srv-dots{display:flex;background:var(--ink);padding:16px;}
+  .gallery-dots{background:transparent;padding:16px 16px 24px;}
+  .sdot{width:8px;height:8px;border-radius:50%;background:rgba(184,150,62,.3);transition:background .3s,transform .3s;}
+  .sdot.active{background:var(--g2);transform:scale(1.2);}
+  
+  /* TOUCH OPTIMIZATION */
+  a,button,.sc{cursor:pointer;-webkit-tap-highlight-color:transparent;}
+  a,button{min-height:44px;}
+}
+</style>
+</head>
+<body>
+<!-- PROMO BAR -->
+<div class="promo-bar">
+  <div class="promo-container">
+    <div class="promo-desktop">
+      <span class="promo-text">
+        Concept demo • Conținut orientativ • Dezvoltat de sky.ro •
+        <a href="mailto:dan.trifan@sky.ro">dan.trifan@sky.ro</a> •
+        <a href="tel:+40720088880">+4 0720 088 880</a>
+      </span>
+      <a href="https://wa.me/40720088880" target="_blank" rel="noopener noreferrer" class="promo-btn">WhatsApp</a>
+    </div>
+    <div class="promo-mobile">
+      <div class="truncate">Concept demo</div>
+      <div class="no-wrap">Dezvoltat de sky.ro</div>
+      <a href="tel:+40720088880" class="no-wrap">+4 0720 088 880</a>
+    </div>
+  </div>
+</div>
+
+<nav id="nav">
+  <a href="#hero" class="logo"><img src="logo.png" alt="Swan Clinic" height="32"></a>
+  <div class="nav-r" id="navLinks">
+    <a href="#about">Despre</a>
+    <a href="#services">Servicii</a>
+    <a href="#oferte">Oferte</a>
+    <a href="tel:0774495232" class="nav-cta">0774 495 232</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Meniu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mob-menu" id="mobMenu">
+  <a href="#about" class="mob-link">Despre</a>
+  <div class="mob-divider"></div>
+  <a href="#services" class="mob-link">Servicii</a>
+  <div class="mob-divider"></div>
+  <a href="#oferte" class="mob-link">Oferte</a>
+  <div class="mob-divider"></div>
+  <a href="#contact" class="mob-link">Contact</a>
+  <a href="tel:0774495232" class="mob-phone">0774 495 232</a>
+</div>
+
+<!-- HERO -->
+<section id="hero">
+  <img class="hero-img" src="hero.jpg" alt="Swan Clinic">
+  <div class="hero-ov1"></div>
+  <div class="hero-ov2"></div>
+  <div class="hero-rule"></div>
+  <span class="htag">București · Sector 1 · 2026</span>
+  <h1 class="hh">Frumusețe<br><em>Fără Compromis</em></h1>
+  <div class="hbottom">
+    <p class="hdesc">Dermatologie, estetică avansată și chirurgie plastică concepute cu grijă pentru fiecare pacient. Vă așteptăm cu drag.</p>
+    <div class="hacts">
+      <a href="#oferte" class="btn-g">Oferte Martie</a>
+      <a href="#contact" class="btn-o">Programare</a>
+    </div>
+  </div>
+  <div class="scrollhint">
+    <div class="sbar"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker-wrap">
+  <div class="ticker-t">
+    <span class="ti">Dermatologie <span class="ts">✦</span></span>
+    <span class="ti">Dermato-estetică <span class="ts">✦</span></span>
+    <span class="ti">Chirurgie Plastică <span class="ts">✦</span></span>
+    <span class="ti">Terapii Regenerative <span class="ts">✦</span></span>
+    <span class="ti">Botox <span class="ts">✦</span></span>
+    <span class="ti">Acid Hialuronic <span class="ts">✦</span></span>
+    <span class="ti">PRP <span class="ts">✦</span></span>
+    <span class="ti">Ozonoterapie <span class="ts">✦</span></span>
+    <span class="ti">Blefaroplastie <span class="ts">✦</span></span>
+    <span class="ti">Dermatologie <span class="ts">✦</span></span>
+    <span class="ti">Dermato-estetică <span class="ts">✦</span></span>
+    <span class="ti">Chirurgie Plastică <span class="ts">✦</span></span>
+    <span class="ti">Terapii Regenerative <span class="ts">✦</span></span>
+    <span class="ti">Botox <span class="ts">✦</span></span>
+    <span class="ti">Acid Hialuronic <span class="ts">✦</span></span>
+    <span class="ti">PRP <span class="ts">✦</span></span>
+    <span class="ti">Ozonoterapie <span class="ts">✦</span></span>
+    <span class="ti">Blefaroplastie <span class="ts">✦</span></span>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-wrap">
+    <div class="about-img-col r">
+      <img src="despre.jpg" alt="Swan Clinic interior" loading="lazy">
+      <div class="about-img-overlay"></div>
+    </div>
+    <div class="about-txt-col r" style="transition-delay:.15s">
+      <span class="sec-label">Cine Suntem</span>
+      <h2 class="sec-h">Expertiză &<br><em>eleganță</em></h2>
+      <div class="about-quote-block">
+        <p>„La Swan Clinic celebrăm <mark>frumusețea, eleganța</mark> și grija pentru sine în fiecare zi."</p>
+      </div>
+      <p class="sec-p">Swan Clinic este destinația ta pentru îngrijire estetică și dermatologică de excepție în inima Bucureștiului. Îmbinăm tehnologia medicală de vârf cu o abordare personalizată, caldă și discretă.</p>
+      <p class="sec-p">Fiecare tratament este gândit individual, adaptat nevoilor și dorințelor tale, pentru rezultate naturale și durabile.</p>
+      <div class="about-stats">
+        <div class="astat"><span class="asn">4</span><span class="asl">Specialități Medicale</span></div>
+        <div class="astat"><span class="asn">100%</span><span class="asl">Îngrijire Personalizată</span></div>
+        <div class="astat"><span class="asn">București</span><span class="asl">Sector 1, Bd. Gh. Duca 13</span></div>
+        <div class="astat"><span class="asn">∞</span><span class="asl">Dedicare & Profesionalism</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES — photo cards -->
+<section id="services">
+  <div class="srv-hdr r">
+    <h2 class="srv-hdr-h">Serviciile<br><em>noastre</em></h2>
+    <p class="srv-hdr-p">De la consultații dermatologice la intervenții chirurgicale estetice, fiecare procedură este realizată de specialiști cu experiență.</p>
+  </div>
+  <div class="srv-cards">
+    <div class="sc r">
+      <img src="Dermatologie.jpg" alt="Dermatologie" loading="lazy">
+      <div class="sc-ov"></div>
+      <div class="sc-top"><div class="sc-num">01</div></div>
+      <div class="sc-body">
+        <div class="sc-name">Dermatologie</div>
+        <div class="sc-sub">Diagnostic & tratament</div>
+        <span class="sc-tag">Consultații</span>
+      </div>
+    </div>
+    <div class="sc r" style="transition-delay:.08s">
+      <img src="Dermato-Estetica.jpg" alt="Dermato-Estetică" loading="lazy">
+      <div class="sc-ov"></div>
+      <div class="sc-top"><div class="sc-num">02</div></div>
+      <div class="sc-body">
+        <div class="sc-name">Dermato-estetică</div>
+        <div class="sc-sub">Botox · Acid hialuronic · PRP</div>
+        <span class="sc-tag">Fără bisturiu</span>
+      </div>
+    </div>
+    <div class="sc r" style="transition-delay:.16s">
+      <img src="blefaroplastie.jpg" alt="Chirurgie Plastică" loading="lazy">
+      <div class="sc-ov"></div>
+      <div class="sc-top"><div class="sc-num">03</div></div>
+      <div class="sc-body">
+        <div class="sc-name">Chirurgie plastică</div>
+        <div class="sc-sub">Blefaroplastie & mai Mult</div>
+        <span class="sc-tag">Intervenții</span>
+      </div>
+    </div>
+    <div class="sc r" style="transition-delay:.24s">
+      <img src="biorevitalizare.jpg" alt="Terapii Regenerative" loading="lazy">
+      <div class="sc-ov"></div>
+      <div class="sc-top"><div class="sc-num">04</div></div>
+      <div class="sc-body">
+        <div class="sc-name">Terapii regenerative</div>
+        <div class="sc-sub">Ozonoterapie & biorevitalizare</div>
+        <span class="sc-tag">Inovație</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICIi - Pagination Dots -->
+<div class="srv-dots" id="srvDots">
+  <span class="sdot active" data-index="0"></span>
+  <span class="sdot" data-index="1"></span>
+  <span class="sdot" data-index="2"></span>
+  <span class="sdot" data-index="3"></span>
+</div>
+
+<!-- OFFERS -->
+<section id="oferte">
+  <div class="oferte-top r">
+    <div>
+      <span class="olabel">Luna femeii · Martie 2026</span>
+      <h2 class="oferte-h">Oferte<br><em>de nerefuzat</em></h2>
+    </div>
+    <p class="oferte-side">Martie este luna dedicată vouă, doamnelor și domnișoarelor! Am pregătit oferte exclusive la prețuri de nerefuzat, pentru a celebra grija pentru sine. Este momentul perfect să vă răsfățați și să vă oferiți atenția pe care o meritați.</p>
+  </div>
+  <div class="offers-layout r">
+    <div class="prices-col">
+      <div class="prices">
+        <div class="pb">
+          <div class="pb-label">Botox</div>
+          <div class="pr"><div class="pr-name">1 Zonă</div><div class="pr-val">450<sup>LEI</sup></div></div>
+          <div class="pr"><div class="pr-name">2 Zone</div><div class="pr-val">600<sup>LEI</sup></div></div>
+          <div class="pr"><div class="pr-name">3 Zone</div><div class="pr-val">900<sup>LEI</sup></div></div>
+        </div>
+        <div class="pb">
+          <div class="pb-label">Acid hialuronic</div>
+          <div class="pr"><div class="pr-name">0,5 ml<small>Volum redus</small></div><div class="pr-val"><span class="pr-from">de la</span>600<sup>LEI</sup></div></div>
+          <div class="pr"><div class="pr-name">1 ml<small>Volum standard</small></div><div class="pr-val"><span class="pr-from">de la</span>1.200<sup>LEI</sup></div></div>
+        </div>
+        <div class="pb">
+          <div class="pb-label">Terapii</div>
+          <div class="pr"><div class="pr-name">PRP</div><div class="pr-val"><span class="pr-from">de la</span>500<sup>LEI</sup></div></div>
+          <div class="pr"><div class="pr-name">Ozonoterapie</div><div class="pr-val">300<sup>LEI</sup></div></div>
+        </div>
+        <div class="pb">
+          <div class="pb-label">Chirurgie plastică</div>
+          <div class="pr"><div class="pr-name">Blefaroplastie<small>Superioară</small></div><div class="pr-val">600<sup>€</sup></div></div>
+          <div class="pr"><div class="pr-name">Blefaroplastie<small>Inferioară</small></div><div class="pr-val">800<sup>€</sup></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="offers-img-col">
+      <img src="oferta.jpg" alt="Tratamente estetice Swan Clinic" loading="lazy">
+      <div class="offers-img-col-ov"></div>
+      <div class="offers-img-label">
+        <span>Oferte exclusive</span>
+        <p>Celebrăm luna femeii cu prețuri de nerefuzat</p>
+      </div>
+    </div>
+  </div>
+  <div class="cta-strip r">
+    <div class="cta-l">
+      <span class="cta-tag">Programați-vă acum</span>
+      <h3 class="cta-h">Sunați-ne pentru<br><em>mai multe detalii</em></h3>
+    </div>
+    <a href="tel:0774495232" class="cta-phone">0774 495 232</a>
+  </div>
+</section>
+
+<!-- GALLERY GRID -->
+<div id="gallery">
+  <div class="gi w2 h2 r">
+    <img src="galerie_clinica_excelenta.jpg" alt="" loading="lazy">
+    <div class="gi-label"><span>Clinică de Excelență</span></div>
+  </div>
+  <div class="gi w2 r" style="transition-delay:.07s">
+    <img src="galerie_Tratamente_Faciale.jpg" alt="" loading="lazy">
+    <div class="gi-label"><span>Tratamente Faciale</span></div>
+  </div>
+  <div class="gi w2 r" style="transition-delay:.07s">
+    <img src="galerie_acid_hialuronic.jpg" alt="" loading="lazy">
+    <div class="gi-label"><span>Acid Hialuronic</span></div>
+  </div>
+  <div class="gi r" style="transition-delay:.14s">
+    <img src="galerie_dermato_estetica.jpg" alt="" loading="lazy">
+    <div class="gi-label"><span>Dermato-Estetică</span></div>
+  </div>
+  <div class="gi r" style="transition-delay:.18s">
+    <img src="galerie_ingrijire avansata.jpg" alt="" loading="lazy">
+    <div class="gi-label"><span>Îngrijire Avansată</span></div>
+  </div>
+  <div class="gi w2 r" style="transition-delay:.22s">
+    <img src="galerie_terapii_regenerative.jpg" alt="" loading="lazy">
+    <div class="gi-label"><span>Terapii Regenerative</span></div>
+  </div>
+</div>
+
+<!-- Gallery - Pagination Dots -->
+<div class="srv-dots gallery-dots" id="galleryDots">
+  <span class="sdot active" data-index="0"></span>
+  <span class="sdot" data-index="1"></span>
+  <span class="sdot" data-index="2"></span>
+  <span class="sdot" data-index="3"></span>
+  <span class="sdot" data-index="4"></span>
+  <span class="sdot" data-index="5"></span>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-g">
+    <div class="r">
+      <h2 class="ch">Vă Așteptăm<br><em>cu drag</em></h2>
+      <div class="cinfo-list">
+        <div class="ci"><span class="cik">Adresă</span><span class="civ">Bd. Gheorghe Duca Nr. 13<br>Sector 1, București</span></div>
+        <div class="ci"><span class="cik">Programări</span><span class="civ"><a href="tel:0774495232">0774 495 232</a></span></div>
+        <div class="ci"><span class="cik">Email</span><span class="civ"><a href="mailto:contact@swanclinic.ro">contact@swanclinic.ro</a></span></div>
+      </div>
+    </div>
+    <div class="r" style="transition-delay:.15s">
+      <p class="ftitle">Programați o vizită</p>
+      <form onsubmit="return false;">
+      <div class="frow">
+        <div class="field"><input type="text" name="nume" autocomplete="name" placeholder="Nume" required></div>
+        <div class="field"><input type="tel" name="telefon" autocomplete="tel" placeholder="Telefon" required></div>
+      </div>
+      <div class="field"><input type="text" name="serviciu" placeholder="Serviciu Dorit"></div>
+      <div class="field"><textarea name="mesaj" placeholder="Mesaj (opțional)"></textarea></div>
+      <div class="fsub-row">
+        <p class="fnote">Vă vom contacta în cel mai scurt timp pentru confirmare.</p>
+        <button class="btn-sub" id="fsub" type="submit">Trimite →</button>
+      </div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- MAP -->
+<div class="map-label r">Locația Noastră · Bd. Gheorghe Duca Nr. 13, Sector 1, București</div>
+<iframe class="map-frame"
+  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2707.3054711879727!2d26.077141999999995!3d44.4488772!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x40b2017e6809e5bb%3A0xba79492801366919!2sSwan%20Clinic!5e1!3m2!1sen!2sro!4v1773218966535!5m2!1sen!2sro"
+  allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Swan Clinic Locație"></iframe>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div>
+      <img src="logo.png" alt="Swan Clinic" class="f-logo" style="height:48px;margin-bottom:18px;">
+      <p class="f-brand-p">Frumusețe, eleganță și grijă pentru sine, în inima Bucureștiului, la dispoziția dumneavoastră în fiecare zi.</p>
+      <div class="f-socials">
+        <a href="#" class="fsoc" aria-label="Instagram">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="#" class="fsoc" aria-label="Facebook">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="#" class="fsoc" aria-label="TikTok">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+        </a>
+      </div>
+    </div>
+    <div>
+      <span class="fcol-title">Servicii</span>
+      <ul class="fcol-list">
+        <li><a href="#services">Dermatologie</a></li>
+        <li><a href="#services">Dermato-Estetică</a></li>
+        <li><a href="#services">Chirurgie Plastică</a></li>
+        <li><a href="#services">Terapii Regenerative</a></li>
+        <li><a href="#oferte">Botox</a></li>
+        <li><a href="#oferte">Acid Hialuronic</a></li>
+        <li><a href="#oferte">PRP & Ozonoterapie</a></li>
+      </ul>
+    </div>
+    <div>
+      <span class="fcol-title">Program</span>
+      <ul class="fcol-list schedule">
+        <li><span>Luni – Vineri</span><span>09:00 – 20:00</span></li>
+        <li><span>Sâmbătă</span><span>10:00 – 17:00</span></li>
+        <li><span>Duminică</span><span>Închis</span></li>
+      </ul>
+    </div>
+    <div>
+      <span class="fcol-title">Contact</span>
+      <ul class="fcol-list">
+        <li><a href="tel:0774495232">0774 495 232</a></li>
+        <li><a href="mailto:contact@swanclinic.ro">contact@swanclinic.ro</a></li>
+        <li>Bd. Gheorghe Duca Nr. 13</li>
+        <li>Sector 1, București</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-mid">
+    <div class="fml"></div>
+    <div class="fmtag"><span class="fmtag-s">✦</span><span class="fmtag-t">Frumusețe · Eleganță · Grijă pentru Sine</span><span class="fmtag-s">✦</span></div>
+    <div class="fml"></div>
+  </div>
+  <div class="footer-bot">
+    <span class="f-copy">© 2026 Swan Clinic. Toate drepturile rezervate.</span>
+    <div class="f-links">
+      <a href="#">Politică de Confidențialitate</a>
+      <span>·</span>
+      <a href="#">Termeni și Condiții</a>
+      <span>·</span>
+      <a href="#">GDPR</a>
+    </div>
+    <span class="f-copy">Design cu ♡ pentru Swan Clinic</span>
+  </div>
+  <div class="skyro-credit">
+    <a href="https://sky.ro" target="_blank" rel="noopener noreferrer">
+      Crafted in the clouds by
+      <img src="skyro.png" alt="sky.ro logo">
+    </a>
+  </div>
+</footer>
+
+<!-- WhatsApp Floating Button -->
+<a href="https://wa.me/40720088880" target="_blank" rel="noopener noreferrer" aria-label="Chat pe WhatsApp" class="whatsapp-float">
+  <svg viewBox="0 0 24 24" fill="currentColor">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<script>
+// Nav - Schimbă culoarea la scroll
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => nav.classList.toggle('s', scrollY > 60));
+
+// Meniu Hamburger Mobil
+const hamburger = document.getElementById('hamburger');
+const mobMenu = document.getElementById('mobMenu');
+const mobLinks = document.querySelectorAll('.mob-link');
+
+// Deschide/Închide meniul la click pe buton
+hamburger.addEventListener('click', () => {
+  hamburger.classList.toggle('open');
+  mobMenu.classList.toggle('open');
+});
+
+// Închide meniul automat când dai click pe un link din el
+mobLinks.forEach(link => {
+  link.addEventListener('click', () => {
+    hamburger.classList.remove('open');
+    mobMenu.classList.remove('open');
+  });
+});
+
+// Reveal - Animațiile la scroll
+const io = new IntersectionObserver(e => e.forEach(x => {
+  if (x.isIntersecting) {
+    x.target.classList.add('v');
+    io.unobserve(x.target);
+  }
+}), { threshold: .07 });
+document.querySelectorAll('.r').forEach(el => io.observe(el));
+
+// Servicii - Pagination Dots
+const srvCards = document.querySelector('.srv-cards');
+const srvDots = document.querySelectorAll('.sdot');
+if (srvCards && srvDots.length) {
+  srvCards.addEventListener('scroll', () => {
+    const scrollLeft = srvCards.scrollLeft;
+    const cardWidth = srvCards.querySelector('.sc').offsetWidth + 12; // + gap
+    const activeIndex = Math.round(scrollLeft / cardWidth);
+    srvDots.forEach((dot, i) => dot.classList.toggle('active', i === activeIndex));
+  });
+}
+
+// Galerie - Pagination Dots
+const gallery = document.getElementById('gallery');
+const galleryDots = document.querySelectorAll('#galleryDots .sdot');
+if (gallery && galleryDots.length) {
+  gallery.addEventListener('scroll', () => {
+    const scrollLeft = gallery.scrollLeft;
+    const cardWidth = gallery.querySelector('.gi').offsetWidth + 3; // + gap
+    const activeIndex = Math.round(scrollLeft / cardWidth);
+    galleryDots.forEach((dot, i) => dot.classList.toggle('active', i === activeIndex));
+  });
+}
+
+// Validare și trimitere Formular
+const form = document.querySelector('#contact form');
+const btnSub = document.getElementById('fsub');
+
+form.addEventListener('submit', function(e) {
+  e.preventDefault(); // Oprește reîncărcarea paginii
+  
+  // Verifică dacă toate câmpurile "required" sunt completate
+  if (form.checkValidity()) {
+    const originalText = btnSub.textContent;
+    btnSub.textContent = 'Trimis ✓';
+    btnSub.style.background = 'var(--g)';
+    
+    // Revine la starea inițială după 3 secunde și golește formularul
+    setTimeout(() => {
+      btnSub.textContent = originalText;
+      btnSub.style.background = '';
+      form.reset(); 
+    }, 3000);
+  }
+});
+</script>
+</body>
+</html>
